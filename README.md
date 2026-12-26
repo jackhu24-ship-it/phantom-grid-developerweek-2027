@@ -1,7 +1,9 @@
 # PHANToM GRID :: DeveloperWeek 2027 Hackathon
 > **Official Competition**: [DeveloperWeek 2027 Hackathon: Nationwide In-Person & Virtual Challenge](https://developerweek-2027-hackathon.devpost.com/)  
-> **Registration Status**: HIGHLY RECOMMENDED [Global Hybrid, Solo/Team Allowed]  
+> **Registration Status**: REGISTERED SOLO (Devpost `Thanks for registering!`, Submission Window opens `2027-01-25 10:00 AM PST` / `2027-01-26 02:00 GMT+8`)  
 > **Official Submission Deadline**: February 11, 2027 (11:59 PM PST)  
+> **Public GitHub Repository**: https://github.com/jackhu24-ship-it/phantom-grid-developerweek-2027  
+> **Demo Video (YouTube, 1440P, 2:15)**: https://youtu.be/ATilMev_4ww  
 > **Solo Architect**: Commander Jack Hu (Solo HITL Sovereign)  
 > **Co-Signed Authority**: Commander Xiaomi (Chief of Staff & Customs)  
 
